@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>सीक्रेट मैसेज · Vault</title>
+<meta name="claude:search" content="A premium secret message tool in Hindi called Vault. You write a message and set a password to turn it into an encrypted code, share the code, and the receiver unlocks it with the same password. Elegant dark and gold design, works like an encrypted note or cipher tool, entirely in the browser.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="brand">
+<div class="seal"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.2"/></svg></div>
+<div class="eyebrow">Vault</div>
+<h1>सीक्रेट मैसेज</h1>
+<p class="sub">अपने शब्दों को सुरक्षित कोड में बदलिए। सिर्फ सही पासवर्ड वाला ही उन्हें पढ़ पाएगा।</p>
+</header>
+
+<div class="seg">
+<button id="t1" class="on" type="button">एन्क्रिप्ट करें</button>
+<button id="t2" type="button">डिक्रिप्ट करें</button>
+</div>
+
+<section class="card" id="p1">
+<label for="m1">आपका मैसेज</label>
+<textarea id="m1" placeholder="यहाँ अपना गोपनीय संदेश लिखिए"></textarea>
+<label for="pw1">पासवर्ड</label>
+<div class="pw"><input id="pw1" type="password" placeholder="कम से कम 4 अक्षर" autocomplete="new-password"><button class="eye" type="button" data-for="pw1">दिखाएँ</button></div>
+<button class="go" id="b1" type="button">सीक्रेट कोड बनाएँ</button>
+<div class="out" id="o1">
+<label>आपका सीक्रेट कोड</label>
+<div class="box" id="r1"></div>
+<button class="copy" id="c1" type="button">कोड कॉपी करें</button>
+</div>
+</section>
+
+<section class="card hide" id="p2">
+<label for="cd">सीक्रेट कोड</label>
+<textarea id="cd" placeholder="मिला हुआ कोड यहाँ पेस्ट कीजिए"></textarea>
+<label for="pw2">पासवर्ड</label>
+<div class="pw"><input id="pw2" type="password" placeholder="भेजने वाले का बताया पासवर्ड" autocomplete="current-password"><button class="eye" type="button" data-for="pw2">दिखाएँ</button></div>
+<button class="go" id="b2" type="button">संदेश खोलें</button>
+<div class="out" id="o2">
+<label id="l2">आपका संदेश</label>
+<div class="box msg" id="r2"></div>
+</div>
+</section>
+
+<p class="note" style="margin-top:28px;letter-spacing:.06em">Created by Aryan Kumar</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
